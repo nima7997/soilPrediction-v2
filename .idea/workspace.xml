@@ -5,14 +5,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2feafa02-22b7-48d3-b610-ec69b84c2f0b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Soil2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Soil_XG.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Soil_nn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model c.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/newTest - Sheet1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_nn.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_nn_features.joblib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_nn_model.keras" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_nn_model_bootstrap.keras" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_nn_model_fixed.keras" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_nn_scaler.joblib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_scaler.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_tiny_nn.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_xgb_augmented.joblib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/phi_xgb_bootstrap_models.joblib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/predicted_cohesion.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_nn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/xgboost_cohesion_clay.pkl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Predicted_phi.csv" beforeDir="false" afterPath="$PROJECT_DIR$/Predicted_phi.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/phi_model.joblib" beforeDir="false" afterPath="$PROJECT_DIR$/phi_model.joblib" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,9 +44,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="35FEV8Sz1Qquefe9lMU7eOTvWMo" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -40,14 +55,27 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Soil_XG.executor": "Run",
+    "Python.Soil_nn.executor": "Run",
     "Python.main.executor": "Run",
+    "Python.model c.executor": "Run",
     "Python.test.executor": "Run",
+    "Python.test_nn.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/User/Desktop/myCorner/Soil2"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Desktop\myCorner\Soil2" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Desktop\myCorner\Soil2" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
